@@ -1,0 +1,3 @@
+INFO:aiogram.dispatcher:Start polling
+INFO:aiogram.dispatcher:Run polling for bot @Countingcaloriessbot id=8842937806 - ' бжу бот'
+INFO:aiogram.event:Update id=212458427 is handled. Duration 367 ms by bot id=8842937806

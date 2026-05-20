@@ -1,0 +1,15 @@
+[Unit]
+Description=Nutrition Telegram Bot
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/nutrition-bot
+Environment=PYTHONPATH=/opt/nutrition-bot
+ExecStart=/usr/bin/python3 bot/main.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
